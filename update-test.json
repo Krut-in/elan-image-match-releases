@@ -1,11 +1,11 @@
 {
   "channel": "test",
-  "version": "0.4.0",
-  "installer_url": "https://github.com/Krut-in/elan-image-match-releases/releases/download/v0.4.0/ElanMatch-Setup-0.4.0.exe",
-  "sha256": "0f1adfa4932c443e37f87b62d279fdfa3686f0e162be176d0e9217279ed88809",
-  "size": 665852237,
-  "notes": "The app now keeps itself up to date. A new version downloads while you work and installs the next time you open the app, which takes about a minute.\n\nEach result card now shows one piece with its metal versions. Show more brings up further matches, and Find pieces like this searches the library from any result. A Compare switch on the enlarged picture puts your photo beside the match. A copy button next to each style number copies it in one click. History keeps your recent lookups, and Keep forever saves one for good.\n\nMatching is now tuned for jewelry, so the other metal versions of a piece rank higher. Confidence scores can read differently from before. The Jewelry tuning switch in Settings turns this off if you ever need the old scores.",
+  "version": "0.4.1",
+  "installer_url": "https://github.com/Krut-in/elan-image-match-releases/releases/download/v0.4.1/ElanMatch-Setup-0.4.1.exe",
+  "sha256": "ff26759e5c4d7244e9eb38aee2ef3e6108899d2a7907411985141852c2795eae",
+  "size": 665831624,
+  "notes": "Nothing changes in how the app works. This update checks that new versions reach each PC on their own.",
   "one_way": false,
   "reindex": false,
-  "published": "2026-11-30T16:52:03Z"
+  "published": "2026-11-30T17:30:41Z"
 }
