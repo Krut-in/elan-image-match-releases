@@ -1,0 +1,11 @@
+{
+  "channel": "office",
+  "version": "0.4.2",
+  "installer_url": "https://github.com/Krut-in/elan-image-match-releases/releases/download/v0.4.2/ElanMatch-Setup-0.4.2.exe",
+  "sha256": "aaa286c47f555ea0c46bd543c3971a5d082ed4e33c21be5920b2e985bf7b6c04",
+  "size": 665850322,
+  "notes": "Updates now finish cleanly: after an update the app shows its new version and does not try the same update again.",
+  "one_way": false,
+  "reindex": false,
+  "published": "2026-11-30T18:16:46Z"
+}
