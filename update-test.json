@@ -1,11 +1,11 @@
 {
   "channel": "test",
-  "version": "0.5.0",
-  "installer_url": "https://github.com/Krut-in/elan-image-match-releases/releases/download/v0.5.0/ElanMatch-Setup-0.5.0.exe",
-  "sha256": "f93b708aff809120ce3ece23147753ad05f1bd92648de58e28c0b0684b0ce3c4",
-  "size": 665998723,
-  "notes": "The app has a new look. New search, History and Settings sit at the top of every page. On the results, arrows take you back and forward between the searches of one lookup. Home opens straight onto the photo box.\n\nEach result card now ends in a Copy image button, so you can paste the picture into a chat or an email without opening it. Right-click a photo for Copy image, the style number and the other choices. Right-click an empty spot on home or the results to choose Paste photo, or a History row to open it or keep it forever. A new photo pasted or dropped over your results asks before it starts a new search.\n\nCrop to the piece now works by dragging a box, or with the arrow keys. The enlarged picture puts the buttons beside the photo and shows the buyer's photo small in the corner. Press This is the piece when you find the right one, or None of these when nothing matches, and History shows what you marked. Search again on History starts a fresh lookup and keeps the old one.\n\nThe app now keeps a record of each search in its own folder and copies it to a folder beside the library, so the matching can be checked over time. Your History stays as it was.",
+  "version": "0.5.1",
+  "installer_url": "https://github.com/Krut-in/elan-image-match-releases/releases/download/v0.5.1/ElanMatch-Setup-0.5.1.exe",
+  "sha256": "d3d7a99e534e13c77ae825fc3afcba232dd6d8b78adf1dcf7502db57e5b31dd5",
+  "size": 666021964,
+  "notes": "Crop to the piece has a second way to crop. Press Draw around, hold the mouse button and trace a loop around the piece. Only the inside of the loop is searched, on a white ground, so a hand or a piece beside it is left out. Crop again brings your loop back. Box still works as before.\n\nYou can now zoom into the enlarged picture. Scroll the mouse wheel over the photo to zoom in where the pointer is, and drag to look around. Double-click, or press Fit in the corner, to see the whole photo again. Copy image always copies the whole photo.",
   "one_way": false,
   "reindex": false,
-  "published": "2026-12-04T21:05:26Z"
+  "published": "2026-12-04T22:22:48Z"
 }
