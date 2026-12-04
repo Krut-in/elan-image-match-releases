@@ -1,11 +1,11 @@
 {
   "channel": "test",
-  "version": "0.4.2",
-  "installer_url": "https://github.com/Krut-in/elan-image-match-releases/releases/download/v0.4.2/ElanMatch-Setup-0.4.2.exe",
-  "sha256": "aaa286c47f555ea0c46bd543c3971a5d082ed4e33c21be5920b2e985bf7b6c04",
-  "size": 665850322,
-  "notes": "Updates now finish cleanly: after an update the app shows its new version and does not try the same update again.",
+  "version": "0.5.0",
+  "installer_url": "https://github.com/Krut-in/elan-image-match-releases/releases/download/v0.5.0/ElanMatch-Setup-0.5.0.exe",
+  "sha256": "f93b708aff809120ce3ece23147753ad05f1bd92648de58e28c0b0684b0ce3c4",
+  "size": 665998723,
+  "notes": "The app has a new look. New search, History and Settings sit at the top of every page. On the results, arrows take you back and forward between the searches of one lookup. Home opens straight onto the photo box.\n\nEach result card now ends in a Copy image button, so you can paste the picture into a chat or an email without opening it. Right-click a photo for Copy image, the style number and the other choices. Right-click an empty spot on home or the results to choose Paste photo, or a History row to open it or keep it forever. A new photo pasted or dropped over your results asks before it starts a new search.\n\nCrop to the piece now works by dragging a box, or with the arrow keys. The enlarged picture puts the buttons beside the photo and shows the buyer's photo small in the corner. Press This is the piece when you find the right one, or None of these when nothing matches, and History shows what you marked. Search again on History starts a fresh lookup and keeps the old one.\n\nThe app now keeps a record of each search in its own folder and copies it to a folder beside the library, so the matching can be checked over time. Your History stays as it was.",
   "one_way": false,
   "reindex": false,
-  "published": "2026-11-30T17:53:42Z"
+  "published": "2026-12-04T21:05:26Z"
 }
